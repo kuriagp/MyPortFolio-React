@@ -38,6 +38,7 @@ function App() {
 
         <ProjectList projects={filteredProjects} />
       </main>
+      <footer><h4>Build with Love By Peter Gikonyo</h4></footer>
     </div>
   );
 }
