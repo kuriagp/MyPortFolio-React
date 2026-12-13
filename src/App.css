@@ -1,0 +1,155 @@
+
+.app-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  color: #243b55;
+  margin-bottom: 8px;
+}
+
+.app-header p {
+  color: #666;
+}
+
+.form-section,
+.projects-section {
+  background: #fff;
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.form-section h2,
+.projects-section h2 {
+  margin-bottom: 20px;
+  color: #243b55;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea,
+.search-section input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.search-section input:focus {
+  border-color: #2878c8;
+}
+
+.form-group textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+button {
+  background-color: #2878c8;
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #185a9d;
+}
+
+.search-section {
+  margin-bottom: 20px;
+}
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.project-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.project-image {
+  width: 100px;
+  height: 90px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e7edf5;
+  color: #52677f;
+  border-radius: 6px;
+}
+
+.project-details h3 {
+  color: #243b55;
+  margin-bottom: 5px;
+}
+
+.project-details p {
+  color: #666;
+}
+
+.empty-message {
+  color: #777;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    width: 94%;
+    margin: 20px auto;
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .form-section,
+  .projects-section {
+    padding: 18px;
+  }
+
+  .project-card {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .project-image {
+    width: 75px;
+    height: 75px;
+  }
+}
