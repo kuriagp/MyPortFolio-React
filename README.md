@@ -14,3 +14,66 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+
+## Personal Project Showcase App
+
+Description
+
+A simple React application that allows users to display, add, and search for projects.
+
+Features
+
+Display projects.
+
+Add new projects.
+
+Search and filter projects.
+
+Save projects using localStorage.
+
+Responsive user interface.
+
+Technologies Used
+
+React
+
+JavaScript
+
+Vite
+
+CSS
+
+Vitest
+
+React Testing Library
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/kuriagp/MyPortFolio-React.git
+
+Navigate to the project folder:
+
+cd MyPortFolio-React
+
+Install dependencies:
+
+npm install
+
+Run the Application
+
+npm run dev
+
+Run Tests
+
+npm test
+
+Author
+
+Peter Gikonyo
+
+GitHub: https://github.com/kuriagp
+
